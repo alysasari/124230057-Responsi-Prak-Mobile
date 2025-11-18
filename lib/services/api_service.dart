@@ -13,7 +13,7 @@ class ApiService {
         final data = jsonDecode(resp.body);
         if (data == null) return [];
 
-        // API may return a top-level List or an object containing a 'data' List.
+        
         List<dynamic> list;
         if (data is List) {
           list = data;
@@ -28,7 +28,7 @@ class ApiService {
         return [];
       }
     } catch (e) {
-      // print supaya bisa debug tetapi tidak crash
+
       debugPrint('API error: $e');
       return [];
     }

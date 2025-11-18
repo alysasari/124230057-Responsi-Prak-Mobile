@@ -143,11 +143,11 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 borderRadius: BorderRadius.circular(18),
               ),
               child: Padding(
-                padding: const EdgeInsets.all(20), // padding lebih kecil
+                padding: const EdgeInsets.all(20), 
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    // FOTO
+                   
                     Stack(
                       alignment: Alignment.bottomRight,
                       children: [
@@ -168,7 +168,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
                     const SizedBox(height: 14),
 
-                    // NAMA
+                 
                     Text(
                       fullname,
                       style: theme.textTheme.titleLarge?.copyWith(
@@ -183,7 +183,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
                     const SizedBox(height: 20),
 
-                    // BUTTON LOGOUT
+                 
                     SizedBox(
                       width: double.infinity,
                       child: ElevatedButton.icon(

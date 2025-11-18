@@ -4,13 +4,13 @@ import 'package:shared_preferences/shared_preferences.dart';
 class AuthService {
   static Box get _box => Hive.box('users');
 
-  // REGISTER → fullname, username, email, password
+  
   static Future<bool> register(
       String fullname, String username, String email, String password) async {
     
     final key = username.toLowerCase();
 
-    // Username tidak boleh duplikat
+  
     if (_box.containsKey(key)) return false;
 
     final user = {
@@ -24,7 +24,7 @@ class AuthService {
     return true;
   }
 
-  // LOGIN → username + password
+ 
   static Future<Map<String, dynamic>?> login(
       String username, String password) async {
     
@@ -37,7 +37,7 @@ class AuthService {
     if (user['password'] == password) {
       final prefs = await SharedPreferences.getInstance();
 
-      // SIMPAN SESSION
+      
       await prefs.setBool('loggedIn', true);
       await prefs.setString('currentUser', user['username']);
 
@@ -47,13 +47,12 @@ class AuthService {
     return null;
   }
 
-  // LOGOUT → hapus session
+ 
   static Future<void> logout() async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.clear();
   }
 
-  // GET CURRENT USER → ambil username dari SharedPreferences
   static Future<Map<String, dynamic>?> currentUser() async {
     final prefs = await SharedPreferences.getInstance();
     final username = prefs.getString('currentUser');

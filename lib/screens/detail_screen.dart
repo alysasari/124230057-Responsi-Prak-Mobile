@@ -110,7 +110,7 @@ class _DetailScreenState extends State<DetailScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // --- COVER IMAGE ---
+          
             Stack(
               children: [
                 ClipRRect(
@@ -137,7 +137,6 @@ class _DetailScreenState extends State<DetailScreen> {
 
             const SizedBox(height: 20),
 
-            // --- CONTENT CARD ---
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: Card(
@@ -148,7 +147,7 @@ class _DetailScreenState extends State<DetailScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      // Title
+                    
                       Text(
                         p.title,
                         style: Theme.of(context).textTheme.headlineSmall?.copyWith(
@@ -157,7 +156,7 @@ class _DetailScreenState extends State<DetailScreen> {
                       ),
                       const SizedBox(height: 10),
 
-                      // Price and rating
+                  
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
@@ -182,7 +181,6 @@ class _DetailScreenState extends State<DetailScreen> {
 
                       const SizedBox(height: 20),
 
-                      // --- Description ---
                       const Text(
                         "Description",
                         style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
@@ -195,7 +193,6 @@ class _DetailScreenState extends State<DetailScreen> {
 
                       const SizedBox(height: 20),
 
-                      // --- Category ---
                       if (p.category.isNotEmpty) ...[
                         const Text(
                           "Category",
@@ -208,7 +205,7 @@ class _DetailScreenState extends State<DetailScreen> {
                         ),
                       ],
                         const SizedBox(height: 12),
-                        // Add/Remove Cart button
+                      
                         SizedBox(
                           width: double.infinity,
                           child: ElevatedButton.icon(

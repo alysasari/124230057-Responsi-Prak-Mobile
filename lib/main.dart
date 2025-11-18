@@ -33,9 +33,9 @@ class MyApp extends StatefulWidget {
 
 class _MyAppState extends State<MyApp> {
   Future<bool> checkLoggedIn() async {
-    // cek shared prefs
+   
     await SharedPreferences.getInstance();
-    // to avoid extra dependency here, we'll rely on route root building to show login/home appropriately
+   
     return Future.value(false);
   }
 
@@ -43,7 +43,7 @@ class _MyAppState extends State<MyApp> {
   Widget build(BuildContext context) {
     final themeProvider = Provider.of<ThemeProvider>(context);
 
-    // note: we will show root '/' that chooses screen based on SharedPreferences inside widget
+   
     return MaterialApp(
       title: 'Product Finder',
       debugShowCheckedModeBanner: false,

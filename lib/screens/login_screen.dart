@@ -42,7 +42,7 @@ class _LoginScreenState extends State<LoginScreen> {
       
       body: Center(
         child: SingleChildScrollView(
-          padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 40), // ⬅️ padding atas diperbesar
+          padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 40), 
           child: Card(
             elevation: 6,
             shape: RoundedRectangleBorder(
@@ -55,7 +55,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    // ⬅️ Judul di tengah & lebih rapih
+                  
                     Text(
                       "Welcome Back",
                       textAlign: TextAlign.center,

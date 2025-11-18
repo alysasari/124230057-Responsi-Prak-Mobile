@@ -38,7 +38,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       body: Column(
         children: [
-          // Top Card
+   
           Padding(
             padding: const EdgeInsets.all(12.0),
             child: Card(
@@ -64,7 +64,7 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
           ),
 
-          // Konten layar
+     
           Expanded(child: screens[_index]),
         ],
       ),
@@ -93,14 +93,14 @@ class _HomeScreenState extends State<HomeScreen> {
         final list = snap.data ?? [];
         if (list.isEmpty) return const Center(child: Text('No data'));
 
-        // build categories once
+     
         final cats = <String>{'All'};
         for (final p in list) {
           if (p.category.isNotEmpty) cats.add(p.category);
         }
         _categories = cats.toList();
 
-        // filter by selected category
+   
         final filtered = _selectedCategory == 'All' ? list : list.where((p) => p.category == _selectedCategory).toList();
 
         return RefreshIndicator(
@@ -110,7 +110,7 @@ class _HomeScreenState extends State<HomeScreen> {
           },
           child: Column(
             children: [
-              // category chips
+      
               SizedBox(
                 height: 54,
                 child: ListView.separated(
@@ -166,7 +166,7 @@ class _HomeScreenState extends State<HomeScreen> {
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
-                                  // image with gradient overlay and price badge
+                                
                                   Stack(
                                     children: [
                                       AspectRatio(
